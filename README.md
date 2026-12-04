@@ -49,7 +49,7 @@ copies already published to follower servers may remain.
 ## PokéTrade
 
 Trade posts are planned, but there are no trade commands yet. If you are mainly
-interested in that feature, [join the PokéPost channel in Brio Bots](https://discord.gg/FzXq7fjRhR).
+interested in that feature, [join the PokéPost channel in BrioBots](https://discord.gg/FzXq7fjRhR).
 This invite gives you the **PokéTrade Interest** role.
 
 Guided thread setup and alternative region emoji sets are also on the roadmap.
