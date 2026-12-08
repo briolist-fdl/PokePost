@@ -70,7 +70,7 @@ function createGuildProfileCommands({form,formStore,activationStore,getSettings,
     '',
     '**In the works**\nPokéTrade posts, guided thread setup, alternative region emoji sets, and more ways to organise your Pokémon GO server.',
     '',
-    'Interested in PokéTrade? Join the PokéPost channel in Brio Bots. The invite gives you the PokéTrade Interest role.'
+    'Interested in PokéTrade? Join the PokéPost channel in BrioBots. The invite gives you the PokéTrade Interest role.'
    ].join('\n');
    const row=new ActionRowBuilder().addComponents(new ButtonBuilder().setStyle(ButtonStyle.Link)
     .setLabel('Join PokéTrade updates').setURL(POKETRADE_INTEREST_URL));

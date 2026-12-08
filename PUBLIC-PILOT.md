@@ -19,7 +19,7 @@ items, not commands that are available yet.
 
 ## PokéTrade interest
 
-Interested in PokéTrade? Join the PokéPost channel in Brio Bots. The invite
+Interested in PokéTrade? Join the PokéPost channel in BrioBots. The invite
 gives you the PokéTrade Interest role.
 
 https://discord.gg/FzXq7fjRhR
