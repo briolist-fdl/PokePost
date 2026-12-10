@@ -1,6 +1,6 @@
 # Privacy information for the closed PokéPost test
 
-This document describes Brio Bots Test and the shared-profile test implementation. It does not replace the existing policy for the production PokéPost bot, which still uses the legacy profile system.
+This document describes BrioBots Test and the shared-profile test implementation. It does not replace the existing policy for the production PokéPost bot, which still uses the legacy profile system.
 
 ## Your profile
 
@@ -30,6 +30,6 @@ Earlier manually captured troubleshooting files, hosting logs and database backu
 
 ## Support
 
-For profile removal or a pending cleanup issue, contact the maintainer in the Brio Bots support channel. Do not post tokens, database addresses or other credentials. You can provide the relevant message link privately when requested.
+For profile removal or a pending cleanup issue, contact the maintainer in the BrioBots support channel. Do not post tokens, database addresses or other credentials. You can provide the relevant message link privately when requested.
 
 This is a description of the closed test's behavior, not a claim that public release requirements or all external data deletion obligations have been completed.
